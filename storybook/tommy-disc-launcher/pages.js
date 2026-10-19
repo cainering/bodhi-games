@@ -24,7 +24,7 @@ window.BOOK_PAGES=[
   "text": "It was a secret agent! \"Tommy, you're the Chosen One. That launcher shoots discs, webs, nets, AND goo!\" \"NO WAY! ME?!\""
  },
  {
-  "img": "img/p06.jpg",
+  "img": "img/p06.jpg?v=2",
   "text": "Tommy slid on his shades. SHING! \"Alright. Mission on.\""
  },
  {
