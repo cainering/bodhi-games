@@ -3,7 +3,7 @@
 A small static site of learning games for Bodhi, adapted from Evan Goldberg's open-source
 joyce-games project (fork of the structure; Goldberg family content removed).
 
-* `settings.js` is the per-child file (name, age, grade, subjects, languages, quiz behavior).
+* `settings.js` is the per-child file (name, starting level, subjects, languages, quiz behavior).
 * No backend: `functionsUrl` is empty, so chat, stars, Homework, and Book Club are hidden.
 * Languages: English, Hebrew, Thai (`questions/thai.js`). Russian is turned off.
 * Thai words must be checked by a native speaker; see `../thai-review.md`.

@@ -134,7 +134,7 @@
 
   function freshKid(name) {
     var s = root.KIDS_SETTINGS || {};
-    var advanced = name === "joyce" || (s.childKey === name && Number(s.age) >= 8);
+    var advanced = name === "joyce" || (s.childKey === name && s.advancedStart === true);
     return {
       math: freshSubject(advanced ? 4 : 1),
       words: freshSubject(advanced ? 4 : 1),

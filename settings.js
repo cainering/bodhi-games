@@ -24,9 +24,8 @@
     /* A short id for saved levels and the star server. Use lowercase letters. */
     childKey: "bodhi",
 
-    /* Used to pick a starting difficulty for Treasure Map. */
-    age: 5,
-    grade: 0, /* 0 = kindergarten */
+    /* Starting difficulty for Brain Breaks: true starts at the harder levels. */
+    advancedStart: false,
 
     /* The name in the browser tab and on the home page. */
     siteTitle: "Bodhi's Web",
@@ -99,12 +98,7 @@
       on: false
     },
 
-    /* Leave levelTestStart as null to use age and grade:
-         kindergarten (grade 0), or age 5 and under, starts at level 1
-         grade 1, or age 7 and under, starts at level 3
-         grade 2, or age 8, starts at level 5
-         grade 3 or higher, or age 9 and up, starts at level 6
-       Or set a number from 1 to 10 to choose the start yourself. */
+    /* Treasure Map starting level: a number from 1 to 10. */
     levelTestStart: 1,
 
     /* Chat and stars.
